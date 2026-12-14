@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browser Studio · fantuznet</title>
+  <link rel="canonical" href="https://fantuz.github.io/">
+  <script>
+    const studio = new URL("https://fantuz.github.io/");
+    studio.search = location.search;
+    studio.hash = location.hash;
+    location.replace(studio.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://fantuz.github.io/"></noscript>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: #f7f6f0; color: #1c1c1b; font: 1.1rem/1.5 "Helvetica Neue", Arial, sans-serif; }
+    main { padding: 2rem; }
+    h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 5rem); letter-spacing: -.06em; }
+    span { color: #ff5026; }
+    a { color: inherit; text-underline-offset: .2em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Browser Studio<span>.</span></h1>
+    <a href="https://fantuz.github.io/">Open the fantuz and fantuznet portfolio ↗</a>
+  </main>
+</body>
+</html>
